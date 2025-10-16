@@ -16,8 +16,8 @@
 
 
 
-int number1 = ReadToConsole("1ci ededi daxil edin:");
-int number2 = ReadToConsole("2ci ededi daxil edin:");
+int number1 = ReadFromConsole("1ci ededi daxil edin:");
+int number2 = ReadFromConsole("2ci ededi daxil edin:");
 
 
 Console.WriteLine("Operatoru daxil edin:");
@@ -31,7 +31,7 @@ int result = Calculator(number1, number2, @operator);
 Console.WriteLine("Netice: " + result);
 
 
-static int ReadToConsole(string text)
+static int ReadFromConsole(string text)
 {
     Console.Write(text);
     int result = 0;

@@ -14,19 +14,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             },
             {
               "$type": "Document",
@@ -34,12 +26,16 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Asiman\\source\\repos\\BPA202-16.10\\BPA202-16.10\\Program.cs",
               "RelativeDocumentMoniker": "BPA202-16.10\\Program.cs",
-              "ToolTip": "C:\\Users\\Asiman\\source\\repos\\BPA202-16.10\\BPA202-16.10\\Program.cs*",
-              "RelativeToolTip": "BPA202-16.10\\Program.cs*",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAlAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Asiman\\source\\repos\\BPA202-16.10\\BPA202-16.10\\Program.cs",
+              "RelativeToolTip": "BPA202-16.10\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-16T13:08:54.981Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
             }
           ]
         }

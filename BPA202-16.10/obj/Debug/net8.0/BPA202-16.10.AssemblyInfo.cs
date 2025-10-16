@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BPA202-16.10")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+508e8c412cd30b77b0f0ac2be487e20d490e828d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de8dbe2d34bc0ca2b4a1434345038097619bca35")]
 [assembly: System.Reflection.AssemblyProductAttribute("BPA202-16.10")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BPA202-16.10")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

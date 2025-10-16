@@ -1,0 +1,15 @@
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\bin\Debug\net8.0\BPA202-16.10.exe
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\bin\Debug\net8.0\BPA202-16.10.deps.json
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\bin\Debug\net8.0\BPA202-16.10.runtimeconfig.json
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\bin\Debug\net8.0\BPA202-16.10.dll
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\bin\Debug\net8.0\BPA202-16.10.pdb
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\BPA202-16.10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\BPA202-16.10.AssemblyInfoInputs.cache
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\BPA202-16.10.AssemblyInfo.cs
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\BPA202-16.10.csproj.CoreCompileInputs.cache
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\BPA202-16.10.sourcelink.json
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\BPA202-16.10.dll
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\refint\BPA202-16.10.dll
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\BPA202-16.10.pdb
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\BPA202-16.10.genruntimeconfig.cache
+C:\Users\Asiman\source\repos\BPA202-16.10\BPA202-16.10\obj\Debug\net8.0\ref\BPA202-16.10.dll
